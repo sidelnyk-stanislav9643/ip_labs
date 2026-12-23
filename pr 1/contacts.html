@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти</title>
+    <link rel="stylesheet" href="style_css.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    
+    <!-- Додаткові стилі для виправлення відображення форми -->
+    <style>
+        /* 1. Виправлення несиметричних країв */
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* 2. Обмеження розтягування поля повідомлення лише по висоті */
+        textarea {
+            resize: vertical;
+        }
+
+        /* 3. Вирівнювання чекбокса та тексту в один рядок */
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 10px; /* Відстань між квадратиком і текстом */
+        }
+        
+        .checkbox-group input[type="checkbox"] {
+            width: auto; /* Скасовує можливе розтягування чекбокса на 100% з базового CSS */
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Зв'яжіться з нами <span role="img" aria-label="Пошта">✉️</span></h1>
+        <p>Маєте питання або хочете поділитися своїми історіями подорожей? Напишіть нам!</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="lviv.html">Львів</a></li>
+                <li><a href="rome.html">Рим</a></li>
+                <li><a href="ny.html">Нью-Йорк</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Форма зворотного зв'язку</h2>
+            <form method="post" action="#">
+                <div>
+                    <label for="userName">Ваше ім'я:</label>
+                    <input type="text" id="userName" name="userName" required>
+                </div>
+                <br>
+                <div>
+                    <label for="userEmail">Електронна пошта:</label>
+                    <input type="email" id="userEmail" name="userEmail" required>
+                </div>
+                <br>
+                <div>
+                    <label for="subject">Тема повідомлення:</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <br>
+                <div>
+                    <label for="message">Повідомлення:</label><br>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <br>
+                <button type="submit">Відправити повідомлення</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Підписка на новини блогу</h2>
+            <form method="post" action="#">
+                <div>
+                    <label for="subEmail">Ваш Email для підписки:</label>
+                    <input type="email" id="subEmail" name="subEmail" placeholder="example@mail.com" required>
+                </div>
+                <br>
+                <!-- Обгортка для чекбокса, яка ставить його в один рядок з текстом -->
+                <div class="checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">Я даю згоду на отримання розсилки</label>
+                </div>
+                <br>
+                <button type="submit">Підписатися</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <section>
+            <h3>Посилання</h3>
+            <a href="#">Про нас</a> | <a href="#">Політика конфіденційності</a> | <a href="#">Умови використання</a>
+        </section>
+        <section>
+            <h3>Соціальні мережі</h3>
+            <p><a href="#">Instagram</a></p>
+            <p><a href="#">YouTube</a></p>
+            <p><a href="#">X (Twitter)</a></p>
+        </section>
+        <section>
+            <p>&copy;2026 Yurii Adventures Blog</p>
+        </section>
+    </footer>
+</body>
+</html>

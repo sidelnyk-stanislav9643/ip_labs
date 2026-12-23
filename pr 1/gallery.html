@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Gallery</title>
+    <link rel="stylesheet" href="style_css.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    
+    <!-- Додаткові стилі для красивої плиткової галереї -->
+    <style>
+        .photo-gallery ul {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); /* Жорстко задаємо 4 колонки */
+            gap: 25px;
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .photo-gallery li {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .photo-gallery li:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .photo-gallery figure {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .photo-gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .photo-gallery figcaption {
+            padding: 15px;
+            font-size: 0.9em;
+            color: #555;
+            text-align: center;
+            background-color: #fafafa;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Travel Gallery <span role="img" aria-label="Камера">📸</span></h1>
+        <p>Найкращі моменти з наших подорожей у фотографіях. Кожна світлина — це окрема історія.</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="lviv.html">Львів</a></li>
+                <li><a href="rome.html">Рим</a></li>
+                <li><a href="ny.html">Нью-Йорк</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="photo-gallery">
+            <ul>
+                <!-- ЛЬВІВ -->
+                <li>
+                    <figure>
+                        <img src="images/Lviv2.jpg" alt="Площа Ринок">
+                        <figcaption>Площа Ринок. Завжди гамірно і неймовірно красиво.</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/Lviv3.jpg" alt="Львівська ратуша">
+                        <figcaption>Львівська ратуша — найкращий оглядовий майданчик.</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/Lviv7.jpg" alt="Оперний театр">
+                        <figcaption>Оперний театр — архітектурний шедевр.</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/Lviv5.jpg" alt="Високий Замок">
+                        <figcaption>Високий Замок — місто як на долоні.</figcaption>
+                    </figure>
+                </li>
+                
+                <!-- РИМ -->
+                <li>
+                    <figure>
+                        <img src="images/Rome.jpg" alt="Колізей">
+                        <figcaption>Колізей. Велична історія античності.</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/Rome4.jpg" alt="Пантеон">
+                        <figcaption>Пантеон — храм усіх богів.</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/Rome2.jpg" alt="Римський форум">
+                        <figcaption>Римський форум — серце стародавньої імперії.</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/Rome7.jpg" alt="Фонтан Треві">
+                        <figcaption>Фонтан Треві. Монетка на щастя.</figcaption>
+                    </figure>
+                </li>
+
+                <!-- НЬЮ-ЙОРК -->
+                <li>
+                    <figure>
+                        <img src="images/NY2.jpg" alt="Таймс-Сквер">
+                        <figcaption>Таймс-Сквер. Нескінченний ритм міста.</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/NY3.jpg" alt="Центральний парк">
+                        <figcaption>Центральний парк — зелений оазис.</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/NY5.jpg" alt="Емпайр-Стейт-Білдінг">
+                        <figcaption>Емпайр-Стейт-Білдінг. Вид на мегаполіс.</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/NY.jpg" alt="Статуя Свободи">
+                        <figcaption>Статуя Свободи — головний символ Нью-Йорка.</figcaption>
+                    </figure>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <section>
+            <h3>Посилання</h3>
+            <a href="#">Про нас</a> | <a href="#">Політика конфіденційності</a> | <a href="#">Умови використання</a>
+        </section>
+        <section>
+            <h3>Соціальні мережі</h3>
+            <p><a href="#">Instagram</a></p>
+            <p><a href="#">YouTube</a></p>
+            <p><a href="#">X (Twitter)</a></p>
+        </section>
+        <section>
+            <p>&copy;2026 Yurii Adventures Blog</p>
+        </section>
+    </footer>
+</body>
+</html>
