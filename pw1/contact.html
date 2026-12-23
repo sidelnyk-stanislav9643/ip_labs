@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Мої три найкращі міста світу</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>Зв'яжіться з нами <span role="img" aria-label="Пошта">✉️</span></h1>
+        <p>Маєте питання або хочете поділитися своїми історіями подорожей? Напишіть нам!</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="lviv.html">Львів</a></li>
+                <li><a href="rome.html">Рим</a></li>
+                <li><a href="ny.html">Нью-Йорк</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="contact.html">Контакти</a></li>
+                <li><a href="contact.html#subscribe">Підписка</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Форма зворотного зв'язку</h2>
+            <form method="post" action="#">
+                <div>
+                    <label for="userName">Ваше ім'я:</label>
+                    <input type="text" id="userName" name="userName" placeholder="Введіть ваше ім'я" required>
+                </div>
+                <div>
+                    <label for="userEmail">Електронна пошта:</label>
+                    <input type="email" id="userEmail" name="userEmail" placeholder="example@mail.com" required>
+                </div>
+                <div>
+                    <label for="subject">Тема повідомлення:</label>
+                    <input type="text" id="subject" name="subject" placeholder="Тема" required>
+                </div>
+                <div>
+                    <label for="message">Повідомлення:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Ваше повідомлення..." required></textarea>
+                </div>
+                <button type="submit">Відправити повідомлення</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section id="subscribe">
+            <h2>Підписка на новини блогу</h2>
+            <form method="post" action="#">
+                <div>
+                    <label for="subEmail">Ваш Email для підписки:</label>
+                    <input type="email" id="subEmail" name="subEmail" placeholder="example@mail.com" required>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="consent" name="consent" required>
+                    <label for="consent">Я даю згоду на отримання розсилки</label>
+                </div>
+                <button type="submit">Підписатися</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-block">
+            <h3>Корисні посилання</h3>
+            <a href="#">Про нас</a> | <a href="#">Політика конфіденційності</a> | <a href="#">Умови використання</a>
+        </div>
+        <div class="footer-block">
+            <h3>Соціальні мережі</h3>
+            <p><a href="#">Instagram</a> | <a href="#">YouTube</a> | <a href="#">X (Twitter)</a></p>
+        </div>
+        <div class="footer-block">
+            <h3>Контакти</h3>
+            <p><a href="contact.html">Сторінка контактів</a> | <a href="mailto:stanislav.sidelnyk@itcollege.lviv.ua">stanislav.sidelnyk@itcollege.lviv.ua</a></p>
+        </div>
+        <div class="footer-block">
+            <p>&copy; 2026 Stanislav Sidelnyk Adventures Blog</p>
+        </div>
+    </footer>
+</body>
+</html>

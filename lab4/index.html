@@ -1,75 +1,139 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Лабораторна робота №4 — Student card FORM</title>
 </head>
-
 <body>
     <header>
-        <h1>Картка студента</h1>
+        <h1>Student card FORM</h1>
     </header>
+
     <main>
-        <section>
-            <form action="" method="post">
+        <form action="#" method="post" enctype="multipart/form-data">
+            <section>
                 <h2>Personal Information</h2>
                 <fieldset>
                     <legend>Provide your details</legend>
-                    <label for="name">Full name</label>
-                    <input type="text" id="name" name="fullname">
-                    <br>
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
-                    <br>
-                    <label for="password">Password</label>
-                    <input type="password" id="password" name="password" required>
-                    <br>
-                    <label for="number">Number</label>
-                    <input type="number" id="number" name="number" required>
-                    <br>
-                    <label for="date">Date of Birth:</label>
-                    <input type="date" id="date" name="date">
-                    <br>
-                    <label for="radio">Gender</label>
-                    <br>
-                    <label for="Male">Male</label>
-                    <input type="radio" id="Male" name="gender">
-                    <br>
-                    <label for="Female">Female</label>
-                    <input type="radio" id="Male" name="gender">
-                    <br>
-                    <label for="checkboxes">Known Languages</label>
-                    <br>
-                    <label for="checkbox">Ukrainian</label>
-                    <input type="checkbox" id="Ukrainian" name="language">
-                    <br>
-                    <label for="checkbox">English</label>
-                    <input type="checkbox" id="English" name="language">
-                    <br>
-                    <label for="checkbox">German</label>
-                    <input type="checkbox" id="German" name="language">
-                    <br>
-                    <label for="checkbox">Spanish</label>
-                    <input type="checkbox" id="Spanish" name="language">
-                    <br>
-                    <label for="select">Country:</label>
-                    <select name="Country" id="select">
-                        <option value="Ukraine">Ukraine</option>
-                        <option value="England">England</option>
-                        <option value="Germany">Germany</option>
-                        <option value="Spain">Spain</option>
-                        <option value="Other">Other</option>
-                    </select>
-                    <br>
-                    <br>
-                    <input type="submit">
 
+                    <p>
+                        <label for="fullName">Full Name:</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </p>
+
+                    <p>
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" placeholder="Enter a password" minlength="6" required>
+                    </p>
+
+                    <p>
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" name="age" min="14" max="100" required>
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </p>
+
+                    <p>
+                        Gender:<br>
+                        <input type="radio" id="genderMale" name="gender" value="male" required>
+                        <label for="genderMale">Male</label><br>
+                        <input type="radio" id="genderFemale" name="gender" value="female">
+                        <label for="genderFemale">Female</label><br>
+                        <input type="radio" id="genderOther" name="gender" value="other">
+                        <label for="genderOther">Other</label>
+                    </p>
+
+                    <p>
+                        Languages Known:<br>
+                        <input type="checkbox" id="langEnglish" name="languages" value="english">
+                        <label for="langEnglish">English</label><br>
+                        <input type="checkbox" id="langSpanish" name="languages" value="spanish">
+                        <label for="langSpanish">Spanish</label><br>
+                        <input type="checkbox" id="langFrench" name="languages" value="french">
+                        <label for="langFrench">French</label>
+                    </p>
+
+                    <p>
+                        <label for="country">Country:</label>
+                        <select id="country" name="country" required>
+                            <option value="">Select your country</option>
+                            <option value="ukraine">Ukraine</option>
+                            <option value="poland">Poland</option>
+                            <option value="germany">Germany</option>
+                            <option value="usa">USA</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
                 </fieldset>
-            </form>
-        </section>
-    </main>
-</body>
+            </section>
 
+            <section>
+                <h2>College Subjects</h2>
+                <fieldset>
+                    <legend>Select your subjects</legend>
+
+                    <p>
+                        <label for="subjects">Choose subjects:</label><br>
+                        <select id="subjects" name="subjects" multiple size="4">
+                            <option value="mathematics">Mathematics</option>
+                            <option value="computer_science">Computer Science</option>
+                            <option value="physics">Physics</option>
+                            <option value="chemistry">Chemistry</option>
+                            <option value="english">English</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="interest">Rate your interest in Computer Science:</label>
+                        <input type="range" id="interest" name="interest" min="1" max="10" value="7">
+                    </p>
+                </fieldset>
+            </section>
+
+            <section>
+                <h2>Skills Assessment</h2>
+                <fieldset>
+                    <legend>Assess your skills</legend>
+
+                    <p>
+                        <label for="skills">Describe your skills:</label><br>
+                        <textarea id="skills" name="skills" rows="5" cols="50" placeholder="List your skills here..."></textarea>
+                    </p>
+
+                    <p>
+                        <label for="resume">Upload your resume:</label>
+                        <input type="file" id="resume" name="resume">
+                    </p>
+
+                    <p>
+                        <label for="favoriteColor">Pick your favorite color:</label>
+                        <input type="color" id="favoriteColor" name="favoriteColor" value="#000000">
+                    </p>
+
+                    <p>
+                        <label for="studyTime">Preferred study time:</label>
+                        <input type="time" id="studyTime" name="studyTime">
+                    </p>
+
+                    <p>
+                        <input type="submit" value="Submit Survey">
+                    </p>
+                </fieldset>
+            </section>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; Student card by Stanislav Sidelnyk. All rights reserved.</p>
+    </footer>
+</body>
 </html>

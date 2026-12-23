@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia — Практична робота №3</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav aria-label="Головна навігація">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section-block">
+            <h1>Ласкаво просимо до World Trivia!</h1>
+            <p>
+                <strong>World Trivia</strong> — міжнародна освітньо-розважальна платформа для вікторин,
+                загадок та цікавих фактів з усього світу. Перевірте ерудицію, змагайтеся з гравцями
+                з різних країн та відкривайте нові теми щодня.
+            </p>
+        </section>
+
+        <section id="trivia" class="section-block">
+            <h2>Цікаві факти дня (Trivia)</h2>
+
+            <article class="trivia-item">
+                <img src="assets/SS1.jpg" alt="Архітектура та дворик університету Аль-Карауїн у Марокко">
+                <div>
+                    <h3>Найдавніший університет</h3>
+                    <p>
+                        Університет Аль-Карауїн у Марокко, заснований у 859 році, вважається одним із
+                        найстаріших безперервно діючих навчальних закладів у світі.
+                    </p>
+                </div>
+            </article>
+
+            <article class="trivia-item">
+                <img src="assets/SS1.jpg" alt="Внутрішній дворик і арки університету Аль-Карауїн">
+                <div>
+                    <h3>Історичний центр знань</h3>
+                    <p>
+                        Окрім занять, комплекс відомий своєю давньою бібліотекою з рідкісними рукописами
+                        та архітектурною спадщиною.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section id="categories" class="section-block">
+            <h2>Категорії</h2>
+            <ul class="categories-list">
+                <li><a href="#scores">Наука і технології</a></li>
+                <li><a href="#scores">Географія світу</a></li>
+                <li><a href="#scores">Історія та культура</a></li>
+                <li><a href="#scores">Кіно та музика</a></li>
+            </ul>
+        </section>
+
+        <section id="scores" class="section-block">
+            <h2>Таблиця лідерів</h2>
+            <table class="scores-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Name</th>
+                        <th>Score</th>
+                        <th>Country</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Сідельник Станіслав</td>
+                        <td>9850</td>
+                        <td>Україна</td>
+                        <td>Наука і технології</td>
+                        <td>2026-05-10</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Elena Rostova</td>
+                        <td>9420</td>
+                        <td>Польща</td>
+                        <td>Географія світу</td>
+                        <td>2026-05-11</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Marcus Vance</td>
+                        <td>9100</td>
+                        <td>Канада</td>
+                        <td>Історія та культура</td>
+                        <td>2026-05-12</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Софія Мельник</td>
+                        <td>8890</td>
+                        <td>Україна</td>
+                        <td>Кіно та музика</td>
+                        <td>2026-05-12</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="subscribe" class="section-block">
+            <h2>Щоденний виклик</h2>
+            <p>Отримуйте нову загадку щоранку на пошту.</p>
+            <button
+                type="button"
+                class="btn-subscribe"
+                aria-label="Підписатися на розсилку Puzzle of the Day"
+            >
+                Підписатися на «Puzzle of the Day»
+                <span class="sr-only">(відкриє форму швидкої підписки)</span>
+            </button>
+        </section>
+
+        <section id="contact" class="section-block">
+            <h2>Зв'яжіться з нами</h2>
+            <p>Маєте запитання чи пропозиції нових запитань для вікторини? Напишіть нам.</p>
+
+            <form class="contact-form" action="#" method="post">
+                <label for="user-name">Ваше ім'я:</label>
+                <input type="text" id="user-name" name="name" placeholder="Введіть ваше ім'я" required>
+
+                <label for="user-email">Електронна пошта (Email):</label>
+                <input type="email" id="user-email" name="email" placeholder="example@mail.com" required>
+
+                <label for="user-message">Повідомлення:</label>
+                <textarea id="user-message" name="message" rows="4" placeholder="Текст вашого повідомлення..." required></textarea>
+
+                <button type="submit" class="btn-submit">Надіслати повідомлення</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 World Trivia. Усі права захищено.</p>
+    </footer>
+</body>
+</html>

@@ -1,51 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>lab3</title>
+    <title>Лабораторна робота №3 — Сідельник Станіслав</title>
 </head>
 <body>
-    <header><h1>IT коледж Львівської політехніки</h1></header>
+    <header>
+        <h1>IT коледж Львівської політехніки</h1>
+    </header>
+
     <main>
-        <section>
-            <img src="files/logo_sharaha.jpg" alt="Логотип коледжу" height="300">
-        </section>
-        <section>
-            <h2>Опис</h2>
-            <p>IT коледж Львівської політехніки</p>
-            <ul>
-                <li>фахова передвища освіта</li>
-                <li>державний диплом</li>
-                <li>вступ після 9 і 11 класу</li>
-                <li>стипендія та гуртожитки</li>
-                <li>спорт і англійська</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Відео файл</h2>
-            <video controls height="540" width="80%"><source src="files/video.mp4" type="video/mp4"></video>
-        </section>
-        <section>
-            <h2>Аудіо файл</h2>
-            <audio controls src="files/videoplayback.m4a"></audio>
-        </section>
-        <section>
-            <h2>Відео з YouTube</h2>
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/-zCkzxV9hO8?si=KFTI3-MmLgFfNtDW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </section>
-        <section>
-            <h2>Карта</h2>
-            <iframe src="https://www.google.com/maps/d/embed?mid=1IJ6_T0UyY5C3y_nIz0sSZYpwJlAiOIE&ehbc=2E312F" width="640" height="480"></iframe>
-        </section>
+        <article>
+            <section>
+                <img src="files/logo-lit.jpg" alt="Логотип IT коледжу Львівської політехніки" height="300">
+            </section>
+
+            <section>
+                <h2>Про коледж</h2>
+                <p>Відокремлений структурний підрозділ «Фаховий коледж інформаційних технологій Національного університету „Львівська політехніка“» — сучасний навчальний заклад для майбутніх ІТ-фахівців.</p>
+                <ul>
+                    <li>Фахова передвища освіта</li>
+                    <li>Державний диплом</li>
+                    <li>Вступ після 9 і 11 класу</li>
+                    <li>Стипендія та гуртожитки</li>
+                    <li>Спорт та поглиблене вивчення англійської мови</li>
+                </ul>
+                <button type="button">Підписатися</button>
+            </section>
+
+            <section>
+                <h2>Відеофайл</h2>
+                <video controls height="540" style="width: 80%;">
+                    <source src="files/video.mp4" type="video/mp4">
+                    <p>Ваш браузер не підтримує HTML-відео. <a href="files/video.mp4">Завантажити відео</a>.</p>
+                </video>
+            </section>
+
+            <section>
+                <h2>Аудіофайл</h2>
+                <audio controls>
+                    <source src="files/videoplayback.m4a" type="audio/mp4">
+                    <p>Ваш браузер не підтримує HTML-аудіо. <a href="files/videoplayback.m4a">Завантажити аудіо</a>.</p>
+                </audio>
+            </section>
+
+            <section>
+                <h2>Відео з YouTube</h2>
+                <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/-zCkzxV9hO8"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </section>
+
+            <section>
+                <h2>Музеї та театри Львова (Варіант 2)</h2>
+                <iframe
+                    src="https://www.google.com/maps/d/embed?mid=1IJ6_T0UyY5C3y_nIz0sSZYpwJlAiOIE&ehbc=2E312F"
+                    width="640"
+                    height="480"
+                    title="Карта: Музеї та театри Львова"
+                    loading="lazy">
+                </iframe>
+            </section>
+        </article>
+
         <aside>
-            <h2>Список відео</h2>
+            <h2>Відео каналу коледжу</h2>
             <ul>
-                <li><a href="https://youtu.be/QIdihNcK5pU?si=4v-CBQmlG4EGcf9T" target="_blank"><img src="https://img.youtube.com/vi/QIdihNcK5pU/hqdefault.jpg" alt="Video 1"></a></li>
-                <li><a href="https://youtu.be/3NC1zuyPi-w?si=DcEzBcA5i10KV5Xs" target="_blank"><img src="https://img.youtube.com/vi/3NC1zuyPi-w/hqdefault.jpg" alt="Video 2"></a></li>
-                <li><a href="https://youtu.be/dUdDE_C5zJo?si=l18ZgKDLErNSeQIH" target="_blank"><img src="https://img.youtube.com/vi/dUdDE_C5zJo/hqdefault.jpg" alt="Video 3"></a></li>
+                <li>
+                    <a href="https://youtu.be/QIdihNcK5pU" target="_blank" rel="noopener noreferrer">
+                        <img src="https://img.youtube.com/vi/QIdihNcK5pU/hqdefault.jpg" alt="#Незалежність - це… Говорить молодь" width="240">
+                        <span>#Незалежність - це… Говорить молодь</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://youtu.be/3NC1zuyPi-w" target="_blank" rel="noopener noreferrer">
+                        <img src="https://img.youtube.com/vi/3NC1zuyPi-w/hqdefault.jpg" alt="Коледж - це не просто пари, це люди." width="240">
+                        <span>Коледж - це не просто пари, це люди.</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://youtu.be/FVlhAb7-32U" target="_blank" rel="noopener noreferrer">
+                        <img src="https://img.youtube.com/vi/FVlhAb7-32U/hqdefault.jpg" alt="Щиро вітаємо здобувача освіти Максима ПРОКОПЧУКА (навчальна група КН-130)" width="240">
+                        <span>Щиро вітаємо здобувача освіти Максима ПРОКОПЧУКА (навчальна група КН-130)</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://youtu.be/YeACtT0uOdY" target="_blank" rel="noopener noreferrer">
+                        <img src="https://img.youtube.com/vi/YeACtT0uOdY/hqdefault.jpg" alt="Студрада ІТ коледжу вітає з Великоднем!" width="240">
+                        <span>Студрада ІТ коледжу вітає з Великоднем!</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://youtu.be/dUdDE_C5zJo" target="_blank" rel="noopener noreferrer">
+                        <img src="https://img.youtube.com/vi/dUdDE_C5zJo/hqdefault.jpg" alt="Студентська рада щиро вітає вас зі святом найніжнішої любові." width="240">
+                        <span>Студентська рада щиро вітає вас зі святом найніжнішої любові.</span>
+                    </a>
+                </li>
             </ul>
         </aside>
     </main>
+
+    <footer>
+        <p>&copy; 2026 Сідельник Станіслав. Група ЕП-42.</p>
+    </footer>
 </body>
 </html>

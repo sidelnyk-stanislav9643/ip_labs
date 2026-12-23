@@ -3,42 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lab 7</title>
+    <title>Lab 7 — Flexbox, Grid, Animations</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style_css.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <!-- Варіант 3: селектор header#featured_container -->
-    <header id="featured_container">
-        <div class="featured-header">
-            <h1 class="featured-title">Рекомендоване та актуальне</h1>
+    <!-- Варіант 3: селектор header#featured_container (актуальна структура з https://lpnu.ua/) -->
+    <header id="featured_container" aria-label="Featured News and Announcements">
+        <div class="featured-container">
+            <div class="featured-grid">
+                <article class="featured-card">
+                    <a href="https://lpnu.ua/news/zvit-rektora-pro-osnovni-dosiahnennia-lvivskoi-politekhniky-u-2025-rotsi-na-konferentsii">
+                        <img src="assets/featured1.jpg" width="720" height="360" alt="Фасад головного корпусу Львівської політехніки">
+                        <div class="shadow_featured"></div>
+                        <h2><span>Звіт ректора про основні досягнення Львівської політехніки у 2025 році на Конференції трудового колективу Університету</span></h2>
+                    </a>
+                </article>
+
+                <article class="featured-card">
+                    <a href="https://lpnu.ua/news/instytuty-dosiahnennia-plany-motyvatsiia-tematychnyi-nomer-zhurnalu-lvivska-politekhnika">
+                        <img src="assets/featured2.jpg" width="720" height="360" alt="Заставка до матеріалу">
+                        <div class="shadow_featured"></div>
+                        <h2><span>Інститути – досягнення, плани, мотивація: тематичний номер журналу «Львівська політехніка»</span></h2>
+                    </a>
+                </article>
+
+                <article class="featured-card">
+                    <a href="https://lpnu.ua/news/politekhnika-ekskursiina">
+                        <img src="assets/featured3.jpg" width="720" height="360" alt="Політехніка екскурсійна">
+                        <div class="shadow_featured"></div>
+                        <h2><span>Політехніка екскурсійна</span></h2>
+                    </a>
+                </article>
+
+                <article class="featured-card">
+                    <a href="https://lpnu.ua/news/lvivska-politekhnika-u-reitynhakh-zakladiv-vyshchoi-osvity">
+                        <img src="assets/featured4.jpg" width="720" height="360" alt="Фронтон головного корпусу Львівської політехніки">
+                        <div class="shadow_featured"></div>
+                        <h2><span>Львівська політехніка у рейтингах закладів вищої освіти</span></h2>
+                    </a>
+                </article>
+            </div>
         </div>
-
-        <section class="featured-links">
-            <a href="#" class="item">
-                <svg class="icon icon-1" viewBox="0 0 512 512"><path /></svg>
-                <span>Підготовчі курси</span>
-            </a>
-
-            <a href="#" class="item">
-                <svg class="icon icon-2" viewBox="0 0 512 512"><path /></svg>
-                <span>З ректорського <br> столу</span>
-            </a>
-
-            <a href="#" class="item">
-                <svg class="icon icon-3" viewBox="0 0 640 512"><path /></svg>
-                <span>Політехніки - для <br> перемоги</span>
-            </a>
-
-            <a href="#" class="item">
-                <svg class="icon icon-4" viewBox="0 0 640 512"><path /></svg>
-                <span>Книга пам'яті</span>
-            </a>
-        </section>
     </header>
 
     <main>
@@ -46,12 +56,11 @@
             <section class="news">
                 <h2 class="title">Новини університету</h2>
                 <div class="grid">
-                    
                     <article class="card">
                         <a href="https://lpnu.ua/news/ukrainska-mova-iak-proiekt-zhyttia-zustrich-iz-frantsuzom-aleksi-odone-u-lvivskii">
                             <div class="thumb">
                                 <img src="assets/news1.jpg" alt="Новина 1">
-                                <span class="date">27 листоп. 2026, 7:45</span>
+                                <span class="date">27 ЛИСТОП. 2026, 07:45</span>
                             </div>
                             <h3>Українська мова як проєкт життя: зустріч із французом Алексі Одоне у Львівській політехніці</h3>
                         </a>
@@ -166,7 +175,6 @@
                             <h3>Ректорку Львівської політехніки Наталію Шаховську обрано заступницею голови Спілки ректорів України</h3>
                         </a>
                     </article>
-
                 </div>
             </section>
         </div>

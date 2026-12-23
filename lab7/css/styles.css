@@ -1,0 +1,276 @@
+:root {
+    --primary: #252775;
+    --gray-bg: #C2C2C2;
+    --blue: #00A1E4;
+    --text-blue: #1b65a7;
+    --white: #ffffff;
+    --font: "Roboto", sans-serif;
+    --font-condensed: "Roboto Condensed", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-family: var(--font);
+    font-size: 1.6rem;
+    background-color: var(--white);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- ВАРІАНТ 3: HEADER#FEATURED_CONTAINER (lpnu.ua) --- */
+header#featured_container {
+    background-color: var(--gray-bg);
+    width: 100%;
+    padding-bottom: 3rem;
+}
+
+header#featured_container::before {
+    display: block;
+    width: 100%;
+    content: "";
+    height: 2px;
+    margin-bottom: 3rem;
+    background: linear-gradient(to right, #979797 0%, #C2C2C2 50%, #979797 100%);
+}
+
+.featured-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Flexbox layout для 4 рекомендованих новин */
+.featured-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.featured-card {
+    flex: 1 1 calc(50% - 12px);
+    position: relative;
+    overflow: hidden;
+    background-color: #222;
+    animation: fadeInUp 0.5s ease both;
+}
+
+.featured-card a {
+    display: block;
+    position: relative;
+    color: var(--white);
+    text-decoration: none;
+    height: 100%;
+    transition: color 0.5s ease-out;
+}
+
+.featured-card img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    opacity: 0.85;
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.featured-card a:hover img {
+    opacity: 1;
+    transform: scale(1.03);
+}
+
+.shadow_featured {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    min-height: 75%;
+    width: 100%;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.85));
+    opacity: 1;
+    pointer-events: none;
+    transition: opacity 0.6s ease-out;
+}
+
+.featured-card a:hover .shadow_featured {
+    opacity: 0.1;
+}
+
+header#featured_container h2 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 0;
+    padding: 24px;
+    border-bottom: 2px solid var(--white);
+    font-family: var(--font-condensed);
+    font-weight: 400;
+    font-size: 2.6rem;
+    line-height: 1.3;
+}
+
+header#featured_container h2 span {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 2px 8px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    transition: background-color 0.5s ease-out;
+}
+
+header#featured_container a:hover h2 span {
+    background-color: var(--blue);
+}
+
+/* --- СЕКЦІЯ НОВИН (CSS GRID) --- */
+.main-container {
+    width: 100%;
+}
+
+.news {
+    display: grid;
+    justify-items: center;
+    padding: 50px 20px 80px;
+    background-color: var(--white);
+}
+
+.title {
+    font-size: 2.6rem;
+    font-weight: 400;
+    color: var(--text-blue);
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+/* Desktop: 1024px і більше — 4 колонки */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    width: 100%;
+    max-width: 1180px;
+}
+
+.card {
+    background-color: var(--white);
+    border: 1px solid #e2e5ec;
+    opacity: 1;
+    animation: fadeInUp 0.5s ease both;
+    transition-property: opacity, box-shadow, transform;
+    transition-duration: 0.4s;
+    transition-timing-function: ease;
+}
+
+.card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+    transform: translateY(-3px);
+    opacity: 0.92;
+}
+
+.card a {
+    display: grid;
+    grid-template-rows: 190px 1fr;
+    height: 100%;
+    text-decoration: none;
+}
+
+.thumb {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #f0f2f5;
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .thumb img {
+    transform: scale(1.04);
+}
+
+.date {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 6px 12px;
+    background-color: rgba(35, 35, 35, 0.72);
+    color: var(--white);
+    font-size: 1.2rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+.card h3 {
+    padding: 14px 16px 18px;
+    font-size: 1.55rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--text-blue);
+    transition: color 0.3s ease;
+}
+
+.card:hover h3 {
+    color: var(--blue);
+}
+
+/* --- АДАПТИВНІСТЬ (МЕДІА-ЗАПИТИ) --- */
+
+/* Tablet: 768px – 1023px — 2 колонки */
+@media (min-width: 768px) and (max-width: 1023px) {
+    header#featured_container h2 {
+        font-size: 2.2rem;
+        padding: 18px;
+    }
+
+    .featured-card img {
+        height: 240px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile: до 767px — 1 колонка */
+@media (max-width: 767px) {
+    .featured-card {
+        flex: 1 1 100%;
+    }
+
+    .featured-card img {
+        height: 220px;
+    }
+
+    header#featured_container h2 {
+        font-size: 1.9rem;
+        padding: 16px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
